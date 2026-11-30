@@ -77,6 +77,7 @@ const toolGroups = [
 ];
 
 const education = [
+  { school: "Atatürk Üniversitesi", degree: "Yazılım Mühendisliği · Yüksek Lisans", year: "Devam ediyor" },
   { school: "Ankara Üniversitesi", degree: "Bilgisayar Mühendisliği · Lisans", year: "2019" },
   { school: "Wissen Akademie", degree: "Siber Güvenlik Eğitimi", year: "2019" },
 ];
@@ -201,7 +202,7 @@ const About = () => {
                     <span className="block text-sm font-medium text-zinc-900">{e.school}</span>
                     <span className="block text-sm text-zinc-500">{e.degree}</span>
                   </span>
-                  <span className="text-sm text-zinc-400">{e.year}</span>
+                  <span className="shrink-0 text-right text-sm text-zinc-400">{e.year}</span>
                 </li>
               ))}
             </ul>
