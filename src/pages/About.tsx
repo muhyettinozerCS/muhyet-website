@@ -18,7 +18,7 @@ const experience: Role[] = [
   {
     title: "Test Engineer / Project Manager / Scrum Master",
     company: "Green Holding",
-    place: "Ankara",
+    place: "İstanbul",
     period: "Nis 2026 – Günümüz",
     current: true,
     points: [
