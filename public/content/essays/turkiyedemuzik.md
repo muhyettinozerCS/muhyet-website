@@ -1,6 +1,5 @@
 ---
-title: "🎵Türkiye’de Müzik Tarihinin Çok Katmanlı Yapısı:
-Antropolojik, Tarihsel ve Estetik Bir İnceleme"
+title: "Türkiye’de Müzik Tarihinin Çok Katmanlı Yapısı: Antropolojik, Tarihsel ve Estetik Bir İnceleme"
 date: "2025-04-18"
 summary: "Bu çalışma, Türkiye’de müziğin tarihsel süreç içerisindeki kültürel, sosyolojik ve estetik dönüşümünü kapsamlı bir bakış açısıyla incelemekte; Orta Asya'dan günümüze kadar gelen çok katmanlı müziksel gelişimi akademik bir düzlemde ele almaktadır."
 ---

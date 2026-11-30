@@ -1,10 +1,10 @@
 ---
-title: "🎵Müziğin Tarihsel Gelişimi: İlkel Ritmlerden Dijital Melodilere"
+title: "Müziğin Tarihsel Gelişimi: İlkel Ritmlerden Dijital Melodilere"
 date: "2025-04-18"
 summary: "Bu yazı, müziğin tarihsel gelişimini ilkel toplumlardan günümüze kadar detaylı şekilde inceleyerek, her dönemin öne çıkan özelliklerini ve bestecilerini ele almaktadır."
 ---
 
-Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, düşüncelerini ve inançlarını müzik aracılığıyla ifade etmişlerdir. Mağara resimlerinden ilkel davullara, oradan bugünün dijital müziğine uzanan bu yolculuk, hem teknolojik hem de kültürel olarak büyük bir gelişim göstermiştir.**
+Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, düşüncelerini ve inançlarını müzik aracılığıyla ifade etmişlerdir. Mağara resimlerinden ilkel davullara, oradan bugünün dijital müziğine uzanan bu yolculuk, hem teknolojik hem de kültürel olarak büyük bir gelişim göstermiştir.
 
 
 

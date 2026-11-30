@@ -4,53 +4,18 @@ import { ArrowRight } from "lucide-react";
 import matter from "gray-matter";
 import Seo from "../components/Seo";
 import Page, { PageHeader } from "../components/Page";
-
-interface EssayMeta {
-    slug: string;
-    title: string;
-    date: string;
-    summary: string;
-}
-
-/** Başlığın başındaki emojiyi liste görünümünde ayırır. */
-export const splitEmoji = (title: string) => {
-    const match = title.match(/^(\p{Extended_Pictographic}️?)\s*(.*)$/u);
-    return match ? { emoji: match[1], text: match[2] } : { emoji: "", text: title };
-};
+import { EssayMeta, formatEssayDate, loadEssayIndex, splitEmoji } from "../utils/essay";
 
 const Essays = () => {
     const [essays, setEssays] = useState<EssayMeta[] | null>(null);
 
     useEffect(() => {
-        const fetchEssays = async () => {
-            try {
-                const res = await fetch("/content/essays/index.json");
-                const files: string[] = await res.json();
-
-                const loadedEssays = await Promise.all(
-                    files.map(async (filename) => {
-                        const slug = filename.replace(".md", "");
-                        const file = await fetch(`/content/essays/${filename}`);
-                        const raw = await file.text();
-                        const { data } = matter(raw);
-
-                        return {
-                            slug,
-                            title: data.title || slug,
-                            date: data.date || "",
-                            summary: data.summary || "",
-                        };
-                    })
-                );
-
-                setEssays(loadedEssays);
-            } catch (error) {
+        loadEssayIndex((raw) => matter(raw))
+            .then(setEssays)
+            .catch((error) => {
                 console.error("Yazılar yüklenemedi:", error);
                 setEssays([]);
-            }
-        };
-
-        fetchEssays();
+            });
     }, []);
 
     return (
@@ -75,18 +40,19 @@ const Essays = () => {
                         ))}
 
                     {essays?.map((essay) => {
-                        const { emoji, text } = splitEmoji(essay.title);
+                        const { text } = splitEmoji(essay.title);
                         return (
                             <Link
                                 key={essay.slug}
                                 to={`/essay/${essay.slug}`}
                                 className="group -mx-4 block rounded-2xl px-4 py-8 transition-colors hover:bg-white"
                             >
-                                {essay.date && (
-                                    <p className="text-sm text-zinc-400">{essay.date.replace(/-/g, ".")}</p>
-                                )}
+                                <p className="flex items-center gap-2 text-sm text-zinc-400">
+                                    {essay.date && <time>{formatEssayDate(essay.date)}</time>}
+                                    {essay.date && <span aria-hidden="true">·</span>}
+                                    <span>{essay.minutes} dk okuma</span>
+                                </p>
                                 <h2 className="mt-2 text-xl font-semibold tracking-tight text-zinc-900 group-hover:text-accent-600 sm:text-2xl">
-                                    {emoji && <span className="mr-2">{emoji}</span>}
                                     {text}
                                 </h2>
                                 {essay.summary && (

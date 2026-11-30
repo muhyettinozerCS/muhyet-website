@@ -1,6 +1,6 @@
 ---
-title: "🎧 Aktif Gürültü Engelleme (ANC) Teknolojisi: Prensipler, Uygulamalar ve Sınırlar"
-date: "18-05-2025"
+title: "Aktif Gürültü Engelleme (ANC) Teknolojisi: Prensipler, Uygulamalar ve Sınırlar"
+date: "2025-05-18"
 summary: "Günümüzde gürültü, bireylerin konforunu, dikkatini ve sağlığını etkileyen önemli çevresel stresörlerden biridir."
 ---
 
@@ -42,7 +42,7 @@ Aktif gürültü engelleme sistemleri özellikle **düşük frekanslı (<1000 Hz
 
 ## 4. Kullanım Alanları
 
-### a. **Kapalı Alanlar**
+### a. Kapalı Alanlar
 
 ANC teknolojisinin en başarılı olduğu alanlardır çünkü ortam akustiği kontrol altındadır:
 
@@ -51,7 +51,7 @@ ANC teknolojisinin en başarılı olduğu alanlardır çünkü ortam akustiği k
 - Ofis kulaklıkları
 - Elektrikli araç içi sistemler
 
-### b. **Açık Alanlar**
+### b. Açık Alanlar
 
 Açık ortamlarda ANC uygulamak **daha zordur** çünkü:
 
