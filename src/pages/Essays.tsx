@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import matter from "gray-matter";
 import Seo from "../components/Seo";
+import Page, { PageHeader } from "../components/Page";
 
 interface EssayMeta {
     slug: string;
@@ -11,8 +12,14 @@ interface EssayMeta {
     summary: string;
 }
 
+/** Başlığın başındaki emojiyi liste görünümünde ayırır. */
+export const splitEmoji = (title: string) => {
+    const match = title.match(/^(\p{Extended_Pictographic}️?)\s*(.*)$/u);
+    return match ? { emoji: match[1], text: match[2] } : { emoji: "", text: title };
+};
+
 const Essays = () => {
-    const [essays, setEssays] = useState<EssayMeta[]>([]);
+    const [essays, setEssays] = useState<EssayMeta[] | null>(null);
 
     useEffect(() => {
         const fetchEssays = async () => {
@@ -39,6 +46,7 @@ const Essays = () => {
                 setEssays(loadedEssays);
             } catch (error) {
                 console.error("Yazılar yüklenemedi:", error);
+                setEssays([]);
             }
         };
 
@@ -46,43 +54,58 @@ const Essays = () => {
     }, []);
 
     return (
-        <motion.div
-            initial={{opacity: 0}}
-            animate={{opacity: 1}}
-            exit={{opacity: 0}}
-            transition={{duration: 0.4}}
-        >
-            <Seo
-                title="Yazılarım | Muhyettin Özer"
-                description="Teknik yazılar."
-                path="/essays"
+        <Page>
+            <Seo title="Yazılarım | Muhyettin Özer" description="Teknik yazılar." path="/essays" />
+
+            <PageHeader
+                eyebrow="Yazılar"
+                title="Teknik yazılar"
+                description="Teknoloji, ses ve müzik üzerine araştırıp derlediğim yazılar."
             />
 
-            <div className="absolute inset-0 -z-10 overflow-hidden">
-                <div
-                    className="absolute w-96 h-96 bg-pink-200 rounded-full blur-3xl opacity-50 top-20 left-20 animate-pulse"/>
-                <div
-                    className="absolute w-80 h-80 bg-blue-200 rounded-full blur-2xl opacity-50 bottom-10 right-10 animate-ping"/>
-            </div>
-            <div className="min-h-screen bg-gray-50 text-gray-900 py-12 px-6">
-                <div className="max-w-3xl mx-auto space-y-6">
-                    {essays.map((essay) => (
-                        <Link
-                            key={essay.slug}
-                            to={`/essay/${essay.slug}`}
-                            className="block p-6 bg-white border rounded-xl shadow hover:shadow-md transition"
-                        >
-                            <h3 className="text-2xl font-semibold mb-2">{essay.title}</h3>
-                            <p className="text-gray-500 text-sm mb-2">{essay.date}</p>
-                            <p className="text-gray-700">{essay.summary}</p>
-                        </Link>
-                    ))}
+            <section className="container-page">
+                <div className="max-w-3xl divide-y divide-zinc-200/80 border-y border-zinc-200/80">
+                    {essays === null &&
+                        [0, 1, 2].map((i) => (
+                            <div key={i} className="animate-pulse py-8">
+                                <div className="h-3 w-24 rounded bg-zinc-200" />
+                                <div className="mt-4 h-5 w-2/3 rounded bg-zinc-200" />
+                                <div className="mt-3 h-4 w-full rounded bg-zinc-100" />
+                            </div>
+                        ))}
+
+                    {essays?.map((essay) => {
+                        const { emoji, text } = splitEmoji(essay.title);
+                        return (
+                            <Link
+                                key={essay.slug}
+                                to={`/essay/${essay.slug}`}
+                                className="group -mx-4 block rounded-2xl px-4 py-8 transition-colors hover:bg-white"
+                            >
+                                {essay.date && (
+                                    <p className="text-sm text-zinc-400">{essay.date.replace(/-/g, ".")}</p>
+                                )}
+                                <h2 className="mt-2 text-xl font-semibold tracking-tight text-zinc-900 group-hover:text-accent-600 sm:text-2xl">
+                                    {emoji && <span className="mr-2">{emoji}</span>}
+                                    {text}
+                                </h2>
+                                {essay.summary && (
+                                    <p className="mt-3 leading-relaxed text-zinc-600">{essay.summary}</p>
+                                )}
+                                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-zinc-900">
+                                    Okumaya devam et
+                                    <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+                                </span>
+                            </Link>
+                        );
+                    })}
+
+                    {essays?.length === 0 && (
+                        <p className="py-8 text-zinc-500">Yazılar şu anda yüklenemedi.</p>
+                    )}
                 </div>
-            </div>
-            <div
-                className="absolute top-0 left-0 w-full h-full animate-gradient bg-gradient-to-r from-blue-300 via-pink-200 to-purple-300 bg-[length:400%_400%] -z-10"
-            />
-        </motion.div>
+            </section>
+        </Page>
     );
 };
 

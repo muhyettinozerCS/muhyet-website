@@ -3,22 +3,13 @@ import Seo from "../components/Seo";
 
 const PrivacyPolicy: React.FC = () => {
   return (
-    <div
-      style={{
-        padding: "2rem",
-        fontFamily: "Inter, sans-serif",
-        lineHeight: 1.6,
-        color: "#1a1a1a",
-        maxWidth: "800px",
-        margin: "0 auto",
-      }}
-    >
+    <div className="prose prose-zinc mx-auto max-w-3xl px-5 pb-24 pt-16 sm:px-8 prose-headings:tracking-tight prose-a:text-accent-600">
       <Seo
         title="Privacy Policy | MSuperAudit"
         description="Privacy policy for the MSuperAudit application."
         path="/privacy-policy-msuperaudit"
       />
-      <h1 style={{ fontSize: "2rem", marginBottom: "1rem" }}>Privacy Policy</h1>
+      <h1>Privacy Policy</h1>
 
       <p>
         <strong>Last updated:</strong> 27 August 2025
@@ -29,14 +20,14 @@ const PrivacyPolicy: React.FC = () => {
           href="https://www.muhyettinozer.com/privacy-policy-msuperaudit"
           target="_blank"
           rel="noopener noreferrer"
-          style={{ color: "#007aff" }}
+         
         >
           https://www.muhyettinozer.com/privacy-policy-msuperaudit
         </a>
       </p>
       <p>
         <strong>Contact email:</strong>{" "}
-        <a href="mailto:muhyettinozer@gmail.com" style={{ color: "#007aff" }}>
+        <a href="mailto:muhyettinozer@gmail.com">
           muhyettinozer@gmail.com
         </a>
       </p>
