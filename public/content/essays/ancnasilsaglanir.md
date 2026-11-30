@@ -8,7 +8,7 @@ summary: "Günümüzde gürültü, bireylerin konforunu, dikkatini ve sağlığ�
 
 ## 1. Giriş
 
-Günümüzde gürültü, bireylerin konforunu, dikkatini ve sağlığını etkileyen önemli çevresel stresörlerden biridir. **Aktif Gürültü Engelleme (Active Noise Cancellation - ANC)** teknolojisi, bu soruna karşı geliştirilen modern bir çözümdür. Gürültünün zıt fazlı ses dalgalarıyla bastırılması esasına dayanır ve özellikle havacılık, tüketici elektroniği, otomotiv ve endüstriyel ortamlarda yaygınlaşmaktadır.
+**Aktif Gürültü Engelleme (Active Noise Cancellation - ANC)** teknolojisi, gürültü sorununa karşı geliştirilen modern bir çözümdür. Gürültünün zıt fazlı ses dalgalarıyla bastırılması esasına dayanır ve özellikle havacılık, tüketici elektroniği, otomotiv ve endüstriyel ortamlarda yaygınlaşmaktadır.
 
 ---
 
@@ -71,23 +71,23 @@ Ancak yine de şu alanlarda gelişmiş sistemler mümkündür:
 
 ## 5. Olası Sorunlar ve Olumsuz Senaryolar
 
-### ❌ Faz Gecikmesi
+### Faz Gecikmesi
 
 - Mikrofon ve hoparlör arasındaki işlem süresi yeterince hızlı değilse zıt fazlı ses **eş zamanlı** oluşmaz. Bu durumda ses iptali yerine **ses bozulması** yaşanır.
 
-### ❌ Ters Etki (Constructive Interference)
+### Ters Etki (Constructive Interference)
 
 - Eğer yanlış hesaplanmış bir zıt faz gönderilirse, ses **azalmak yerine artabilir.**
 
-### ❌ Gürültü Kaynağının Yönü Değişirse
+### Gürültü Kaynağının Yönü Değişirse
 
 - Özellikle açık alanlarda hareketli bir araç, vinç, insan gibi değişken kaynaklar varsa ANC sistemi, hedefe kilitlenemez.
 
-### ❌ Enerji Tüketimi
+### Enerji Tüketimi
 
 - ANC sistemleri özellikle taşınabilir cihazlarda **batarya tüketimini artırır.**
 
-### ❌ Kişisel Konfor
+### Kişisel Konfor
 
 - Bazı kullanıcılar ANC açıkken "kulakta basınç hissi" veya "sessizliğin huzursuzluğu" gibi şikayetler bildirir.
 

@@ -9,7 +9,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 
 
-## 🎶 1. İlkel Toplumlarda Müzik
+## 1. İlkel Toplumlarda Müzik
 
 ### Özellikler:
 - Müzik, doğa seslerinden ilham alınarak oluşturulmuştur (yağmur, kuş sesi, gök gürültüsü vb.).
@@ -22,7 +22,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🏛️ 2. Antik Çağ’da Müzik (MÖ 3000 – MS 500)
+## 2. Antik Çağ’da Müzik (MÖ 3000 – MS 500)
 
 ### Özellikler:
 - Antik Mısır ve Mezopotamya’da müzik, dini törenlerin ve saray yaşamının bir parçasıydı.
@@ -36,7 +36,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## ⛪ 3. Orta Çağ’da Müzik (500–1400)
+## 3. Orta Çağ’da Müzik (500–1400)
 
 ### Özellikler:
 - Gregoryen ilahileri: Tek sesli, Latince dini şarkılar.
@@ -49,7 +49,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🌸 4. Rönesans Dönemi (1400–1600)
+## 4. Rönesans Dönemi (1400–1600)
 
 ### Özellikler:
 - Çok sesli müzik (polifoni) gelişmiştir.
@@ -62,7 +62,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🎻 5. Barok Dönemi (1600–1750)
+## 5. Barok Dönemi (1600–1750)
 
 ### Özellikler:
 - Tonik – dominant sistemi (majör – minör) gelişti.
@@ -76,7 +76,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🎼 6. Klasik Dönem (1750–1820)
+## 6. Klasik Dönem (1750–1820)
 
 ### Özellikler:
 - Senfoni, sonat ve rondo gibi biçimlere bağlılık.
@@ -90,7 +90,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 💖 7. Romantik Dönem (1820–1900)
+## 7. Romantik Dönem (1820–1900)
 
 ### Özellikler:
 - Doğa, aşk, kahramanlık gibi temalar.
@@ -104,7 +104,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🎧 8. 20. Yüzyıl ve Modern Dönem
+## 8. 20. Yüzyıl ve Modern Dönem
 
 ### Özellikler:
 - Caz, blues, rock’n roll, elektronik, minimalizm gibi türler gelişti.
@@ -118,7 +118,7 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🇹🇷 9. Türkiye’de Müzik Tarihi
+## 9. Türkiye’de Müzik Tarihi
 
 ### Geleneksel:
 - Türk Halk Müziği: Yöresel, anonim eserler.
@@ -133,6 +133,6 @@ Müzik, insanlık tarihi kadar eski bir sanattır. İnsanlar duygularını, dü�
 
 ---
 
-## 🎵 Sonuç
+## Sonuç
 
 Müzik tarihi, insanlığın gelişimiyle paralel bir şekilde ilerlemiş; her dönem kendi ruhunu yansıtan melodiler üretmiştir. Müzik, sadece bir eğlence aracı değil, aynı zamanda bir kültür taşıyıcısı ve evrensel bir dildir. Geçmişi anlamak, bugünün müziğini daha iyi değerlendirmemizi sağlar ve geleceğin müziğine ışık tutar.
