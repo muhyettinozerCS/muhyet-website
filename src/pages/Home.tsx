@@ -11,7 +11,7 @@ const sections = [
   {
     to: "/about",
     title: "Hakkımda",
-    description: "5+ yıllık yazılım test ve kalite deneyimim, eğitimim ve ilgi alanlarım.",
+    description: "6+ yıllık yazılım test deneyimim, çalıştığım yerler ve eğitimim.",
     Icon: UserRound,
   },
   {
@@ -34,7 +34,7 @@ const sections = [
   },
 ];
 
-const tools = ["Java", "Selenium", "SQL", "PL/SQL", "Postman", "Git", "Jira"];
+const tools = ["Playwright", "Selenium", "Cypress", "Postman", "Java", "Node.js", "SQL", "Jira"];
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 12 },
