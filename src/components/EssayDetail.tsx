@@ -1,9 +1,12 @@
 import React, { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
+import { ArrowLeft } from "lucide-react";
 import matter from "gray-matter";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import Seo from "./Seo";
+import Page from "./Page";
+import ScrollToTop from "./ScrollToTop";
 
 const EssayDetail = () => {
     const { slug } = useParams();
@@ -44,46 +47,55 @@ const EssayDetail = () => {
     }, [slug]);
 
     return (
-        <>
-        <Seo
-            title={meta?.title ? `${meta.title} | Muhyettin Özer` : "Yazı | Muhyettin Özer"}
-            description={meta?.summary || "Muhyettin Özer'in teknik yazısı."}
-            path={slug && /^[a-z0-9-]+$/.test(slug) ? `/essay/${slug}` : undefined}
-        />
-        <div className="min-h-screen bg-gray-50 text-gray-900 py-12 px-6">
-            <div className="max-w-3xl mx-auto">
-                {error ? (
-                    <div className="text-red-600 text-center mb-6">
-                        Yazı bulunamadı veya yüklenirken bir sorun oluştu.
-                    </div>
-                ) : meta ? (
-                    <>
-                        <h2 className="text-4xl font-bold mb-2">{meta.title}</h2>
-                        <p className="text-gray-500 text-sm mb-6">{meta.date}</p>
-                    </>
-                ) : (
-                    <p className="text-center text-gray-500 mb-6">Yükleniyor...</p>
-                )}
-
-                {content && (
-                    <article className="prose prose-lg max-w-none">
-                        <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                            {content}
-                        </ReactMarkdown>
-                    </article>
-                )}
-
-                <div className="mt-8">
+        <Page>
+            <Seo
+                title={meta?.title ? `${meta.title} | Muhyettin Özer` : "Yazı | Muhyettin Özer"}
+                description={meta?.summary || "Muhyettin Özer'in teknik yazısı."}
+                path={slug && /^[a-z0-9-]+$/.test(slug) ? `/essay/${slug}` : undefined}
+            />
+            <div className="container-page pt-10 sm:pt-16">
+                <div className="mx-auto max-w-3xl">
                     <Link
                         to="/essays"
-                        className="inline-block px-4 py-2 mt-4 bg-blue-100 text-blue-700 rounded hover:bg-blue-200 text-sm"
+                        className="group inline-flex items-center gap-1.5 text-sm font-medium text-zinc-500 hover:text-zinc-900"
                     >
-                        ← Tüm yazılara geri dön
+                        <ArrowLeft size={15} className="transition-transform group-hover:-translate-x-0.5" />
+                        Tüm yazılar
                     </Link>
+
+                    {error ? (
+                        <div className="card mt-10 p-8 text-center text-zinc-600">
+                            Yazı bulunamadı veya yüklenirken bir sorun oluştu.
+                        </div>
+                    ) : meta ? (
+                        <header className="mt-8 border-b border-zinc-200/80 pb-8">
+                            {meta.date && (
+                                <p className="text-sm text-zinc-400">{String(meta.date).replace(/-/g, ".")}</p>
+                            )}
+                            <h1 className="mt-3 text-3xl font-semibold tracking-tight text-zinc-900 sm:text-5xl sm:leading-tight">
+                                {meta.title}
+                            </h1>
+                            {meta.summary && (
+                                <p className="mt-5 text-lg leading-relaxed text-zinc-600">{meta.summary}</p>
+                            )}
+                        </header>
+                    ) : (
+                        <div className="mt-8 animate-pulse space-y-4">
+                            <div className="h-3 w-24 rounded bg-zinc-200" />
+                            <div className="h-10 w-3/4 rounded bg-zinc-200" />
+                            <div className="h-4 w-full rounded bg-zinc-100" />
+                        </div>
+                    )}
+
+                    {content && (
+                        <article className="prose prose-zinc prose-lg mt-10 max-w-none prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-accent-600 prose-img:rounded-2xl">
+                            <ReactMarkdown remarkPlugins={[remarkGfm]}>{content}</ReactMarkdown>
+                        </article>
+                    )}
                 </div>
             </div>
-        </div>
-        </>
+            <ScrollToTop />
+        </Page>
     );
 };
 

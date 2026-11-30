@@ -3,7 +3,7 @@ import Seo from "../components/Seo";
 
 export default function PrivacyPolicy() {
     return (
-        <div style={{ padding: "2rem", lineHeight: 1.6, maxWidth: 920, margin: "0 auto" }}>
+        <div className="prose prose-zinc mx-auto max-w-3xl px-5 pb-24 pt-16 sm:px-8 prose-headings:tracking-tight prose-a:text-accent-600">
             <Seo
                 title="HammurBey Denetim Gizlilik Politikası | Muhyettin Özer"
                 description="HammurBey Denetim uygulamasının gizlilik politikası."

@@ -10,6 +10,7 @@ import Articles from "./components/Articles";
 import Contact from "./pages/Contact";
 import About from "./pages/About";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 import AutoScrollToTop from "./components/AutoScrollToTop";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfUse from "./pages/TermsOfUse";
@@ -46,6 +47,7 @@ function App() {
             <Navbar />
             <AutoScrollToTop />
             <AnimatedRoutes />
+            <Footer />
         </Router>
     );
 }

@@ -5,7 +5,59 @@
 @layer base {
     html {
         scroll-behavior: smooth;
-        scroll-padding-top: 128px; /* 👈 Navbar yüksekliğine göre ayarla */
+        scroll-padding-top: 5rem; /* sabit menü yüksekliği */
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        @apply bg-zinc-50 font-sans text-zinc-900 antialiased;
+        overflow-x: hidden;
+    }
+
+    ::selection {
+        @apply bg-accent-100 text-accent-700;
+    }
+
+    :focus-visible {
+        @apply outline-none ring-2 ring-accent-500 ring-offset-2 ring-offset-zinc-50;
+    }
+}
+
+@layer components {
+    .container-page {
+        @apply mx-auto w-full max-w-content px-5 sm:px-8;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium transition-colors duration-200;
+    }
+
+    .btn-primary {
+        @apply btn bg-zinc-900 text-white hover:bg-zinc-700;
+    }
+
+    .btn-secondary {
+        @apply btn border border-zinc-200 bg-white text-zinc-800 hover:border-zinc-300 hover:bg-zinc-100;
+    }
+
+    .card {
+        @apply rounded-2xl border border-zinc-200/80 bg-white transition duration-200;
+    }
+
+    .card-hover {
+        @apply card hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)];
+    }
+
+    .chip {
+        @apply inline-flex items-center rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs font-medium text-zinc-600;
+    }
+
+    .eyebrow {
+        @apply text-xs font-semibold uppercase tracking-[0.14em] text-accent-600;
+    }
+
+    .field {
+        @apply w-full rounded-xl border border-zinc-200 bg-white px-4 py-3 text-sm text-zinc-900 placeholder:text-zinc-400 transition focus:border-accent-500 focus:outline-none focus:ring-4 focus:ring-accent-100;
     }
 }
 
@@ -13,7 +65,7 @@
     @keyframes fadeIn {
         from {
             opacity: 0;
-            transform: translateY(-8px);
+            transform: translateY(-6px);
         }
         to {
             opacity: 1;
@@ -22,6 +74,19 @@
     }
 
     .animate-fadeIn {
-        animation: fadeIn 0.3s ease-out forwards;
+        animation: fadeIn 0.2s ease-out forwards;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }

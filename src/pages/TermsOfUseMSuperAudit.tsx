@@ -3,7 +3,7 @@ import Seo from "../components/Seo";
 
 export default function TermsOfUse() {
     return (
-        <div style={{ padding: "2rem" }}>
+        <div className="prose prose-zinc mx-auto max-w-3xl px-5 pb-24 pt-16 sm:px-8 prose-headings:tracking-tight prose-a:text-accent-600">
             <Seo
                 title="Terms of Use | MSuperAudit"
                 description="Terms of use for the MSuperAudit application."
